@@ -254,3 +254,6 @@ The following illustration shows the typical components in an image of a sample 
 
 ### Segmentation/Regions for Atomic Key-Pairs and Atomic Tables
 ![image](https://github.com/user-attachments/assets/c3fd7241-1196-432f-ad42-b23268e85e0b)
+
+### Segmentation/Regions for Atomic Key-Pairs and Atomic Tables with role paragraphs as clusters
+![image](https://github.com/user-attachments/assets/e2e29e4f-8a98-4623-bfe9-f4000f51add1)
