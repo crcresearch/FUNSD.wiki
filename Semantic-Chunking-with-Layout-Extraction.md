@@ -248,3 +248,5 @@ Logical roles: Titles, headings, and footers are examples of logical roles of te
 The following illustration shows the typical components in an image of a sample page.
 
 ![IMG_0418](https://github.com/user-attachments/assets/16dbaffb-2bef-4fd8-b0df-51784a5ae9d9)
+
+![image](https://github.com/user-attachments/assets/1ccf7bbe-4653-4bea-8e3f-571a04c1441b)
