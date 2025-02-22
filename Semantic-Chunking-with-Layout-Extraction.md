@@ -196,3 +196,47 @@ Return ONLY the JSON structure with no additional text."""
 ```
 
 ![image](https://github.com/user-attachments/assets/14afb71f-9bdb-49d8-b94a-054560a578e5)
+
+## Experiment 3: Use OCR bounding boxes to analyze layout
+Below is results from a **prototype** Python script that:
+
+1. **Reads** your **OCR JSON** (the sample you provided).  
+2. **Sorts** lines (or paragraphs) by bounding box **y**-coordinate.  
+3. **Heuristically** detects **headings** vs. **body lines**.  
+4. **Groups** lines under the last-detected heading (or in a “Misc” section if no heading is detected).  
+5. **Marks** any line as handwritten if it overlaps a style’s `offset` and `length`.  
+6. **Outputs** a **hierarchical JSON** structure containing headings, lines, bounding boxes, and handwriting flags.
+
+You can adapt these heuristics or add domain-specific logic to suit your documents.
+
+---
+
+## Explanation & Customization
+
+1. **`is_heading` function**:  
+   - Checks for lines in mostly uppercase or lines that end with “:”.  
+   - You can tweak this to better match your headings.
+
+2. **`check_handwriting` function**:  
+   - For each paragraph line, we see if `(offset,length)` overlaps with any style `(offset,length)` that has `is_handwritten=True`.  
+   - Overlap means they’re not disjoint. If overlap is found, returns True.
+
+3. **Sorting & Grouping**:  
+   - We approximate each paragraph’s position by the minimal `y` in its bounding polygon (`approx_y`).  
+   - Sort from top to bottom.  
+   - If `is_heading`, start a new node in `hierarchy`. Otherwise, add to the last heading’s `lines`.
+
+4. **Output**:  
+   - The final data structure is a list of headings, each with a `lines` array.  
+   - Each line has `text`, `bounding_box`, and `is_handwritten`.  
+   - If a line appears before any heading is found, it goes into a default “Misc” heading.
+
+5. **Enhancements**:  
+   - You could detect subheadings vs. main headings (e.g., bigger gaps or indentation).  
+   - You could store OCR confidences or per-word bounding boxes similarly.  
+   - You could unify multiple lines if they’re close in y-coordinates to form paragraphs.  
+   - If you want to handle more advanced layout (like columns or tables), you’d add more sophisticated heuristics or domain logic.
+
+With this script, you do **hierarchical grouping** and **handwriting annotation** **before** calling an LLM—giving you more **control** and a structured starting point. Then, if needed, you can pass the resulting JSON to an LLM to refine headings or annotate fields with domain-specific labels.
+
+![image](https://github.com/user-attachments/assets/1baba468-fc31-4390-8f2c-6d2293f8de5e)
