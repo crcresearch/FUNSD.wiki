@@ -154,4 +154,45 @@ Return ONLY the JSON structure with no additional text."""
  'reading_flow': [],
 ```
 
-## Experiment 1: Using LLMs to 
+## Experiment 2: Using LLMs to find region bounding boxes
+Location of bounding boxes based on output from the following prompt,
+
+```python
+LAYOUT_PROMPT = """Analyze this document's layout structure following these specific steps.
+
+<instructions>
+1. First analyze the visual structure and spatial relationships
+2. Then add an explanation for your reasoning for each region in the field "explanation_of_decision"
+3. Then identify any text that you used for your reasoning  in the field "decision_text"
+3. Then identify the logical reading order
+4. Finally return a JSON structure describing the complete layout
+</instructions>
+
+<example>
+{
+    "document_type": "form",
+    "layout": {
+        "regions": [
+            {
+                "id": "r1",
+                "name": "header",
+                "type": "header",
+                "order": 1,
+                "position": "top of page",
+                "reading_flow": ["r1", "r2"],
+                "explanation_of_decision": "At top of page",
+                "spatial_relationships": [
+                    {
+                        "from_region": "r1",
+                        "to_region": "r2",
+                        "relationship": "above"
+                    }
+                ]
+    }
+}
+</example>
+
+Return ONLY the JSON structure with no additional text."""
+```
+
+![image](https://github.com/user-attachments/assets/14afb71f-9bdb-49d8-b94a-054560a578e5)
