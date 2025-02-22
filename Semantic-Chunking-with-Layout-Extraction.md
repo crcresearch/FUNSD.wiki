@@ -257,3 +257,6 @@ The following illustration shows the typical components in an image of a sample 
 
 ### Segmentation/Regions for Atomic Key-Pairs and Atomic Tables with role paragraphs as clusters
 ![image](https://github.com/user-attachments/assets/e2e29e4f-8a98-4623-bfe9-f4000f51add1)
+
+### Same as above but using GPT's semantic designations for the regions
+![image](https://github.com/user-attachments/assets/699eff1d-9b53-4c76-856d-19ea68b575a6)
