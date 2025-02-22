@@ -240,3 +240,11 @@ You can adapt these heuristics or add domain-specific logic to suit your documen
 With this script, you do **hierarchical grouping** and **handwriting annotation** **before** calling an LLM—giving you more **control** and a structured starting point. Then, if needed, you can pass the resulting JSON to an LLM to refine headings or annotate fields with domain-specific labels.
 
 ![image](https://github.com/user-attachments/assets/1baba468-fc31-4390-8f2c-6d2293f8de5e)
+
+## Experiment 5: Leveraging latest Azure Document Intelligence features
+Document structure layout analysis is the process of analyzing a document to extract regions of interest and their inter-relationships. The goal is to extract text and structural elements from the page to build better semantic understanding models. There are two types of roles in a document layout:
+Geometric roles: Text, tables, figures, and selection marks are examples of geometric roles.
+Logical roles: Titles, headings, and footers are examples of logical roles of texts.
+The following illustration shows the typical components in an image of a sample page.
+
+![IMG_0418](https://github.com/user-attachments/assets/16dbaffb-2bef-4fd8-b0df-51784a5ae9d9)
