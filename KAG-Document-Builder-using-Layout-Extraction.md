@@ -34,3 +34,34 @@
 
 KAG shows significant improvements over traditional RAG approaches in experimental results, with particular strengths in professional domain applications like e-government and healthcare Q&A where knowledge accuracy and logical reasoning are crucial.
 
+## Structures
+### Extraction
+```json
+{
+    "document_type": "form",
+    "layout": {
+        "regions": [
+            {
+                "id": "r1",
+                "name": "header",
+                "type": "header",
+                "order": 1,
+                "position": "top of page"
+            }
+        ],
+        "reading_flow": ["r1", "r2"],
+        "spatial_relationships": [
+            {
+                "from_region": "r1",
+                "to_region": "r2",
+                "relationship": "above"
+            },
+            {
+                "from_region": "r3",
+                "to_region": "r4",
+                "relationship": "left_of"
+            }
+        ]
+    }
+}
+```
