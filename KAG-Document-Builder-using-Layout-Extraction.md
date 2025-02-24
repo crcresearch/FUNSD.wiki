@@ -110,6 +110,7 @@ DOCUMENT_CONTEXT = {
 ```
 
 ### OCR/Layout
+```json
 {
   "6": {
     "name": "Cluster 6",
@@ -154,4 +155,5 @@ DOCUMENT_CONTEXT = {
     ]
   }
 }
+```
 
