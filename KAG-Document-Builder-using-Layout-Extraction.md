@@ -109,3 +109,49 @@ DOCUMENT_CONTEXT = {
 }
 ```
 
+### OCR/Layout
+{
+  "6": {
+    "name": "Cluster 6",
+    "text": "Date: 4/16/90\nDate 5/2/90\n,Date,5/2/90\n,Date,5/3/90\n,Date,\n,Date,\n,Date,5/3/90\nDate 5/3/90\nDate 5/3/90",
+    "boundingBox": [
+      80,
+      69,
+      623,
+      805
+    ],
+    "key_value_pairs": [
+      {
+        "key": "Date",
+        "value": "5/2/90"
+      },
+      [
+        {
+          "key": "Date",
+          "value": "5/2/90"
+        }
+      ],
+      [
+        {
+          "key": "Date",
+          "value": "5/3/90"
+        }
+      ],
+      [
+        {
+          "key": "Date",
+          "value": "5/3/90"
+        }
+      ],
+      {
+        "key": "Date",
+        "value": "5/3/90"
+      },
+      {
+        "key": "Date",
+        "value": "5/3/90"
+      }
+    ]
+  }
+}
+
