@@ -157,3 +157,40 @@ DOCUMENT_CONTEXT = {
 }
 ```
 
+## Pydantic structure
+### Chunks
+```python
+#| export
+class DocumentChunk(BaseModel):
+    id: str  # KAG format: articleID#paraCode#idInPara
+    mainText: str
+    summary: str
+    description: str
+    type: str  # Keep for now, will evolve in KGfr
+    region_id: str  # Keep for layout tracking
+    relationships: List[Dict]
+    # KAG required properties
+    supporting_chunks: List[str] = Field(default_factory=list)
+    belongTo: str  # Basic concept for now
+```
+
+```python
+DOCUMENT_CONTEXT = {
+    "@vocab": "http://schema.org/",
+    "doc": "http://example.org/document#",
+    "chunk": "http://example.org/chunk#",
+    "id": "@id",
+    "type": "@type",
+    "relationships": {
+        "@id": "chunk:hasRelation",
+        "@type": "@id"
+    }
+}
+
+class DocumentGraph(BaseModel):
+    id: str
+    document_type: str
+    chunks: List[DocumentChunk]
+    metadata: Dict
+    context: Dict = DOCUMENT_CONTEXT
+```
