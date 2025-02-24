@@ -35,7 +35,7 @@
 KAG shows significant improvements over traditional RAG approaches in experimental results, with particular strengths in professional domain applications like e-government and healthcare Q&A where knowledge accuracy and logical reasoning are crucial.
 
 ## Structures
-### Extraction
+### Extraction from Clusters (chunks)
 ```json
 {
     "document_type": "form",
@@ -65,3 +65,47 @@ KAG shows significant improvements over traditional RAG approaches in experiment
     }
 }
 ```
+
+### Graph
+#### Document chunk with relationships
+```json
+    {
+        'id': mk_did('chunk', content['text']),
+        'type': content['content_type'],
+        'content': content['text'],
+        'region_id': content['region_id'],
+        'relationships': [
+            {'type': r.relationship, 'target': r.to_region}
+            for r in rels if r.from_region == content['region_id']
+        ]
+    }
+```
+
+#### Document metadata
+```json
+    {
+        'source': img_name,
+        'created': datetime.now().isoformat(),
+        'document_type': doc_type,
+        'num_regions': len(contents),
+        'analysis_version': '1.0',
+        'region_ids': [c['region_id'] for c in contents],
+        'content_types': list(set(c['content_type'] for c in contents))
+    }
+```
+
+#### Context
+```json
+DOCUMENT_CONTEXT = {
+    "@vocab": "http://schema.org/",
+    "doc": "http://example.org/document#",
+    "chunk": "http://example.org/chunk#",
+    "id": "@id",
+    "type": "@type",
+    "relationships": {
+        "@id": "chunk:hasRelation",
+        "@type": "@id"
+    }
+}
+```
+
