@@ -248,4 +248,5 @@ Document requires: `chunks`, `metadata`, `context`, `document_type`, `id`.
     }
 ```
 
-Will add `keyConcepts`.
+1. Will add `keyConcepts` to Region.
+1. Add `embeddingVector` to Region?
