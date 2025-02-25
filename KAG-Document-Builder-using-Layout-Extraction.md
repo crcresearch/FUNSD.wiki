@@ -196,7 +196,7 @@ class DocumentGraph(BaseModel):
 ```
 
 ## Code
-1. `cluster_paragraphs` -> Region `region_id`
+1. `cluster_paragraphs` -> Region `region_id`, `paragraphs`
 2. `group_paragraphs_by_cluster` -> Region `mainText `, `boundingBox`, `keyValuePairs`
 3. `compute_cluster_relationships` -> Region `relationships`
 4. `get_semantic_designation` -> Region `type`
