@@ -194,3 +194,40 @@ class DocumentGraph(BaseModel):
     metadata: Dict
     context: Dict = DOCUMENT_CONTEXT
 ```
+
+## Code
+1. `cluster_paragraphs` -> Region `region_id`
+2. `group_paragraphs_by_cluster` -> Region `mainText `, `boundingBox`, `keyValuePairs`
+3. `compute_cluster_relationships` -> Region `relationships`
+4. `get_semantic_designation` -> Region `type`
+5. `sort_clusters_reading_order` -> Document Metadata `readingOrder`
+
+Region required: `description `, `belongTo`, `supporting_chunks`, `id`.
+Document required: `metadata`, `context`
+
+```json
+"metadata": {
+        "source": "82092117.png",
+        "created": "2025-02-22T16:53:01.911217",
+        "document_type": "fax cover sheet",
+        "num_regions": 7,
+        "analysis_version": "1.0",
+        "region_ids": [
+            "r1",
+            "r2",
+            "r3",
+            "r4",
+            "r5",
+            "r6",
+            "r7"
+        ],
+        "content_types": [
+            "contact information",
+            "header",
+            "instructions",
+            "notice",
+            "note",
+            "footer"
+        ]
+    }
+```
