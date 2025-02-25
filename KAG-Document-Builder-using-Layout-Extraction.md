@@ -206,6 +206,21 @@ Region required: `description `, `belongTo`, `supporting_chunks`, `id`.
 Document required: `metadata`, `context`
 
 ```json
+    "context": {
+        "@vocab": "http://schema.org/",
+        "doc": "http://example.org/document#",
+        "chunk": "http://example.org/chunk#",
+        "id": "@id",
+        "type": "@type",
+        "relationships": {
+            "@id": "chunk:hasRelation",
+            "@type": "@id"
+        }
+    }
+
+```
+
+```json
 "metadata": {
         "source": "82092117.png",
         "created": "2025-02-22T16:53:01.911217",
