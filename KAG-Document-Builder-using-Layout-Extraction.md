@@ -197,13 +197,14 @@ class DocumentGraph(BaseModel):
 
 ## Code
 1. `cluster_paragraphs` -> Region `region_id`, `paragraphs`
-2. `group_paragraphs_by_cluster` -> Region `mainText `, `boundingBox`, `keyValuePairs`
+2. `group_paragraphs_by_cluster` -> Region `mainText `, `boundingBox`, `key_value_pairs`
 3. `compute_cluster_relationships` -> Region `relationships`
 4. `get_semantic_designation` -> Region `type`
 5. `sort_clusters_reading_order` -> Document Metadata `readingOrder`
 
-Region required: `description `, `belongTo`, `supporting_chunks`, `id`.
-Document required: `metadata`, `context`
+Region requires: `description `, `belongTo`, `supporting_chunks`, `id`.
+
+Document requires: `chunks`, `metadata`, `context`, `document_type`, `id`.
 
 ```json
     "context": {
