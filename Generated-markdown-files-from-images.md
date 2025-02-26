@@ -3,6 +3,69 @@
 ![0001463282](https://github.com/user-attachments/assets/14d7d3a6-9465-4d07-ad8a-5319c5343750)
 
 
+## Claude 3.7 Sonnet
+```markdown
+# MARKETING RESEARCH AUTHORIZATION
+(Recommended Proposal Attached)
+
+**Date:** 4/16/90                                              **No.:** 6
+
+**Description:** Y-1 Ultra 100's vs. Winston Ultra 100's
+
+**Requested By:** W. T. Carpenter    **Research Request Attached:** Yes _x_ No ___
+                                     **Budgeted:**               Yes _x_ No ___
+                                     **Original Budgeted Amount:** $3.3
+
+**Competitive Proposals Obtained:**
+
+| Supplier | Cost ($) | Est. Travel | Total Cost | Cost Per Interview |
+|----------|----------|-------------|------------|-------------------|
+| Kapuler | $33,675 +10%Est. | $2000 | $35,675 | $84.2 |
+| Market Facts | $35,000 +10%Est. | $2000 | $37,000 | $87.5 |
+
+**PROJECTED:**
+**Internal Init. Date:** 4/10/90
+**Est. Auth. Date:** 4/12/90
+**Wave(s):** _______________
+**Field Complete:** 6/10/90
+**Wave(s):** _______________
+**Final Report Due:** 7/9/90
+**(Supplier Rpt.)**
+**Wave(s):** _______________
+
+**Summary of MRD Budget:**
+**Total Area Budget:** 370,000.00
+**Current Bal. Available:** 199,900.00
+**This Change:** -35,675.00
+**(From Current Budget)**
+**This Amount:** -0-
+**(From Next Year's Budget)**
+**New Balance:** 164,225.00
+**Committed to Date:** 205,775.00
+**(Current Year)**
+**Project Type:** Product Test
+**(Product Test, A&U, etc.)**
+
+**Sample Size:** 400
+
+**Recommended Supplier:** Kapuler
+
+**Reason(s) for Recommendation:** Lowest project costs
+
+**Submitted By:** [Signature] P.W. Fgeney      **Date:** 5/2/90
+**Approved By:** [Signature] L.E. Gravely     **Date:** 5/7/90
+**Approved By:** ________________             **Date:** ________
+**Approved By:** ________________             **Date:** ________
+**Budget Check:** [Signature] S.A. Howard    **Date:** 5/7/90
+
+**Original - Project File**
+**cc:** S. Millinger (3)                     **Project No.:** 1990-486
+       K. A. Hutchison/S. A. Howard         **Account Name:** BARCLAY
+
+MRD00006 (revised 3/90)
+PPP:10425                                    670801704
+```
+
 ## Grok
 
 ```markdown
